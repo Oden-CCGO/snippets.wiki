@@ -66,5 +66,3 @@ R_inc = dl.derivative(R, w, w_inc)
 # I also find this super convenient
 w in R.coefficients()
 ```
-
-Some Resources:
