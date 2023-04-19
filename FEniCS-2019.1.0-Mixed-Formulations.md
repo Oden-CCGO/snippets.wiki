@@ -1,4 +1,4 @@
-Took the day to learn how `FEniCS` 2019.1.0 handles mixed finite elements. Lots of out-of-date documentation and chasing my tail later, I learned a few things:
+Took the day to learn how FEniCS 2019.1.0 handles mixed finite elements. Lots of out-of-date documentation and chasing my tail later, I learned a few things:
 1. `ufl.split()` the function and the `split()` method of `dl.Function` on a `ufl.MixedElement` have very different behaviors. I would recommend using the former as the method does not keep a link to the original object in the mixed space. This leads to point 2...
 2. When using `ufl.split()` the resulting component functions are "non-terminal" i.e. they are not terminal nodes in the DAG (directed acyclic graph) that a `ufl.Form` is represented by. This is because they keep that link to the original mixed function. So you cannot do many `ufl` form operations directly on the components and need to do them on the mixed or product function. In my case this was `ufl.replace()` and the restriction to only being able to operate on the form at the product level was the behavior I was aiming for. 
 
