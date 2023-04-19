@@ -5,4 +5,4 @@ An automated finite element software which has been deprecated for FEniCSx as of
 * ["Old" Documentation](https://fenicsproject.org/olddocs/).
  
 # 2019.1.0
-* [[Mixed Formulations | FEniCS 2019.1.0 Mixed Formulations]]
+* [[Mixed Formulations | Mixed Formulations (FEniCS 2019.1.0)]]
