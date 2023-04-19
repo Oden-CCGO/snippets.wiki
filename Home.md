@@ -5,7 +5,7 @@ Welcome to the snippets wiki! Please feel free to share any helpful code snippet
 * Each snippet should have its own wiki page with the following:
   * Context and any important additional environment information
   * A list of keywords at the end that will trigger hits when the wiki is searched
-  * A link to the page should then be added to any of the relevant package pages (e.g. 
+  * A link to the page should then be added to any of the relevant package pages (crosslinking encouraged)  
 * If you are adding a snippet for a new software package:
   * Create a dedicated package page similar to the [[FEniCS page | FEniCS]] and link the new snippet.
   * Edit the [[custom sidebar | _Custom_Sidebar]] to include a new header link to the package page.
