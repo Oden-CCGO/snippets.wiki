@@ -59,10 +59,10 @@ dl.plot(sigma)
 plt.sca(ax[1])
 dl.plot(u);
 
-# Can take derivatives of original bilinear form to make incrementals
+# Function is a coefficient of the original form
+w in R.coefficients()
+
+# Allows derivatives of original form to make incrementals
 w_inc = dl.Function(MS)
 R_inc = dl.derivative(R, w, w_inc) 
-
-# I also find this super convenient
-w in R.coefficients()
 ```
